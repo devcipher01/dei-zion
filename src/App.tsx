@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   ArrowRight,
   BookOpen,
@@ -67,6 +67,7 @@ function NavigationLinks() {
 
 function SiteLayout() {
   const { pathname } = useLocation();
+  const mobileMenuRef = useRef<HTMLDetailsElement>(null);
   const pageTitles: Record<string, string> = {
     "/": "Home",
     "/about": "About Us",
@@ -87,6 +88,18 @@ function SiteLayout() {
         : `${pageName} | Dei-Zion Kingdom University Seminary`;
   }, [pageName]);
 
+  useEffect(() => {
+    function closeMenuOnOutsidePointer(event: PointerEvent) {
+      const menu = mobileMenuRef.current;
+      if (menu?.open && event.target instanceof Node && !menu.contains(event.target)) {
+        menu.open = false;
+      }
+    }
+
+    document.addEventListener("pointerdown", closeMenuOnOutsidePointer);
+    return () => document.removeEventListener("pointerdown", closeMenuOnOutsidePointer);
+  }, []);
+
   return (
     <>
       <ScrollToTop />
@@ -99,6 +112,7 @@ function SiteLayout() {
           <NavigationLinks />
         </nav>
         <details
+          ref={mobileMenuRef}
           className="mobile-menu"
           onClick={(event) => {
             if (event.target instanceof Element && event.target.closest("a")) {
