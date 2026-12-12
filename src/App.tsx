@@ -632,11 +632,11 @@ function ApplyPage() {
   const inquiryText = [
     "DEI-ZION PROGRAM INQUIRY",
     "",
-    `Name: ${fullName || "[Applicant name]"}`,
-    `Phone/WhatsApp: ${phoneNumber || "[Applicant phone number]"}`,
-    `Program: ${program || "[Preferred program]"}`,
-    `Level: ${level || "[Preferred level]"}`,
-    `Message: ${message || "[Applicant question]"}`,
+    `Name: ${fullName}`,
+    `Phone/WhatsApp: ${phoneNumber}`,
+    `Program: ${program}`,
+    `Level: ${level}`,
+    ...(message.trim() ? [`Message: ${message.trim()}`] : []),
   ].join("\n");
 
   const whatsappHref = `https://wa.me/${WHATSAPP_NUMBERS[0].replace(/\D/g, "")}?text=${encodeURIComponent(inquiryText)}`;
@@ -678,6 +678,7 @@ function ApplyPage() {
               name="fullName"
               value={fullName}
               onChange={(event) => setFullName(event.target.value)}
+              placeholder="Enter full name"
               autoComplete="name"
               required
             />
@@ -689,6 +690,7 @@ function ApplyPage() {
               name="phoneNumber"
               value={phoneNumber}
               onChange={(event) => setPhoneNumber(event.target.value)}
+              placeholder="Enter phone number"
               autoComplete="tel"
               required
             />
