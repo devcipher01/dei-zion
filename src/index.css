@@ -169,3 +169,117 @@ footer .small{color:var(--gold);font-family:"Cormorant Garamond",serif;font-styl
   .brand span{font-size:1rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.prog-card{transition:none}}
+
+/* Multi-page navigation and updated institutional content */
+.top{gap:1.5rem}
+.top .desktop-nav{align-items:center;justify-content:flex-end;gap:.8rem}
+.top .desktop-nav a{white-space:nowrap;font-size:.82rem}
+.top .desktop-nav a.active{color:var(--gold-soft)}
+.top .desktop-nav .nav-apply{color:var(--navy-deep);background:var(--gold);padding:.35rem .65rem;border-radius:3px}
+.mobile-menu{display:none;position:relative;color:var(--gold-soft)}
+.mobile-menu summary{cursor:pointer;list-style:none;padding:.45rem .8rem;border:1px solid var(--gold);border-radius:3px;font-weight:600}
+.mobile-menu summary::-webkit-details-marker{display:none}
+.mobile-menu nav{position:absolute;right:0;top:calc(100% + .6rem);z-index:20;display:grid;min-width:230px;padding:.7rem;background:var(--navy-deep);border:1px solid var(--gold);box-shadow:0 12px 24px rgba(0,0,0,.25)}
+.mobile-menu nav a{padding:.55rem .7rem;color:#e9e3cf;text-decoration:none}
+.mobile-menu nav a:hover,.mobile-menu nav a.active{background:rgba(240,217,138,.12);color:var(--gold-soft)}
+.mobile-menu nav .nav-apply{color:var(--gold-soft)}
+.institution-hero{display:block;min-height:370px;padding:clamp(3rem,8vw,7rem) clamp(1rem,8vw,7rem)}
+.institution-hero .hero-text{max-width:900px;margin:0 auto;text-align:center}
+.institution-hero h1{max-width:850px;margin:.6rem auto;font-size:clamp(2.2rem,5vw,4.2rem)}
+.institution-hero .tagline{max-width:800px;margin:1.1rem auto 0}
+.institution-hero .home-motto{max-width:800px;margin:1rem auto 0;color:#e5e8f5}
+.institution-hero .actions{justify-content:center}
+.home-overview{padding-bottom:2.5rem}
+.admissions-banner{display:flex;align-items:center;justify-content:center;gap:1.2rem;flex-wrap:wrap;padding:1.2rem;background:#f3ead0;color:var(--navy);text-align:center}
+.admissions-banner p{font-family:"Cormorant Garamond",serif;font-size:1.5rem;font-weight:700}
+.admissions-banner .btn{padding:.5rem 1rem;color:var(--navy-deep)}
+.page-admissions-banner{max-width:900px;margin:-1.5rem auto 2.5rem;border-radius:6px}
+.centered-actions{justify-content:center;margin:1.5rem 0 0}
+.text-link{display:inline-flex;align-items:center;gap:.35rem;color:var(--purple);font-weight:700;text-decoration:none}
+.text-link:hover{text-decoration:underline}
+.text-link svg{width:18px;height:18px}
+.founder-section{display:grid;grid-template-columns:1fr minmax(190px,280px);align-items:center;gap:clamp(2rem,6vw,5rem);padding:clamp(3rem,7vw,5rem) clamp(1rem,8vw,7rem);background:var(--navy);color:#fff}
+.founder-copy{max-width:760px;margin-left:auto}
+.founder-copy h2{font-size:clamp(1.9rem,4vw,2.8rem);color:var(--gold-soft);margin:.4rem 0}
+.founder-copy .degrees{margin-bottom:.8rem}
+.founder-copy .text-link{color:var(--gold-soft);margin-top:1.2rem}
+.founder-photo{width:100%;max-height:380px;object-fit:cover;object-position:top;border:3px solid var(--gold);border-radius:4px}
+.home-values{padding-top:3rem}
+.home-values .mv-card .text-link{margin-top:1rem}
+.home-programs{padding-top:3rem}
+.program-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem 1.5rem;max-width:920px;margin:0 auto;list-style:none}
+.program-list li{display:flex;align-items:flex-start;gap:.7rem;padding:.9rem 1rem;background:#fff;border:1px solid #e8e0c8;border-radius:6px;color:#303044}
+.program-list svg{flex:0 0 auto;width:20px;height:20px;color:#8a6d1c;margin-top:.18rem}
+.benediction-section{padding:clamp(3rem,7vw,5rem) 1.5rem;background:var(--navy-deep);color:#fff;text-align:center}
+.benediction-inner{max-width:850px;margin:0 auto}
+.benediction-section h2{font-size:clamp(2rem,4vw,2.8rem);color:var(--gold-soft);margin:.4rem 0 1rem}
+.benediction-section p{font-family:"Cormorant Garamond",serif;font-size:clamp(1.15rem,2.2vw,1.5rem);color:#f2edde}
+.home-news{margin-top:0}
+.home-creed{padding:clamp(3rem,7vw,5rem) 1.5rem;text-align:center;background:var(--purple);color:#fff}
+.home-creed h2{font-size:clamp(2rem,4vw,2.8rem);color:var(--gold-soft);margin:.4rem 0}
+.home-creed p{max-width:620px;margin:0 auto 1.5rem}
+.home-creed .btn{color:var(--navy-deep)}
+.page-shell{max-width:1100px;min-height:60vh;margin:0 auto;padding:clamp(2.5rem,6vw,5rem) clamp(1rem,5vw,3rem)}
+.page-intro{max-width:800px;margin:0 auto 3rem;text-align:center}
+.page-intro h1{font-size:clamp(2.2rem,5vw,3.5rem);color:var(--navy);margin:.4rem 0 .7rem}
+.page-intro p{color:#4b4b60}
+.content-section{margin:0 auto 2.5rem;max-width:900px}
+.content-section h2{font-size:clamp(1.5rem,3vw,2rem);color:var(--navy);margin:0 0 .8rem}
+.content-section p+p{margin-top:1rem}
+.content-section>ul:not(.level-list):not(.commitment-list){padding-left:1.3rem}
+.site-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem 1.5rem;list-style:none;padding:0!important}
+.site-links a{display:inline-flex;align-items:center;gap:.35rem;color:var(--purple);font-weight:600;overflow-wrap:anywhere}
+.site-links svg{width:16px;height:16px;flex:0 0 auto}
+.theme-panel,.recognition-panel,.verification-note{padding:1.5rem;background:#fff;border-left:4px solid var(--gold);border-radius:5px;box-shadow:0 6px 18px rgba(11,26,61,.06)}
+.theme-panel h2:not(:first-child){margin-top:1.7rem}
+.level-list{display:flex;flex-wrap:wrap;gap:.65rem;list-style:none;margin:1rem 0}
+.level-list li{padding:.45rem .8rem;background:#f7efd6;border:1px solid var(--gold);border-radius:999px;color:var(--navy);font-weight:600}
+.content-note{margin-top:1.2rem;color:#55556a;font-size:.95rem}
+.body-card{padding:1.4rem;background:#fff;border:1px solid #e8e0c8;border-top:4px solid var(--gold);border-radius:6px}
+.body-card h2{font-size:1.45rem}
+.body-card li+li{margin-top:.4rem}
+.updated-team{grid-template-columns:repeat(2,minmax(0,1fr));padding-top:0}
+.updated-team-card{align-self:stretch}
+.updated-team-card .team-body h2{font-size:1.3rem;color:var(--navy)}
+.updated-team-card .credentials{font-weight:600;font-size:.9rem}
+.updated-team-card .team-title{margin-top:.5rem}
+.verification-note{max-width:900px;margin:0 auto;background:#fff8e8}
+.verification-note h2{font-size:1.35rem;color:var(--navy);margin-bottom:.5rem}
+.creed-page .faith-articles{display:grid;gap:1rem;margin-top:1.5rem}
+.faith-article{padding:1.3rem;background:#fff;border:1px solid #e8e0c8;border-left:4px solid var(--gold);border-radius:5px}
+.faith-article h2{font-size:1.3rem}
+.faith-article p+p{margin-top:.8rem}
+.confession{padding:1.5rem;background:var(--navy);color:#fff;border-radius:6px}
+.confession h2{color:var(--gold-soft)}
+.confession ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;list-style:none;margin-top:1rem}
+.confession li{display:flex;gap:.6rem;align-items:flex-start}
+.confession li svg{flex:0 0 auto;width:18px;height:18px;color:var(--gold);margin-top:.2rem}
+.commitment-list{display:flex;flex-wrap:wrap;gap:.55rem;list-style:none;margin:1rem 0}
+.commitment-list li{padding:.35rem .7rem;background:#f7efd6;border-radius:999px;color:var(--navy);font-weight:600}
+.application-steps ol{display:grid;gap:.9rem;padding-left:1.5rem}
+.contact-channels{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.contact-channels .channel{min-width:0}
+.address{max-width:760px;margin:1rem auto 0}
+.not-found{text-align:center}
+.not-found .btn{margin-top:1rem}
+.brand img{width:44px;height:44px;border-radius:4px;object-fit:contain;background:transparent}
+.accreditation-seal{float:right;width:180px;height:180px;margin:0 0 1rem 1.5rem;object-fit:contain}
+.updated-team-card>img{object-position:center 18%}
+
+@media (max-width:1200px){
+  .top .desktop-nav{display:none}
+  .mobile-menu{display:block}
+}
+@media (max-width:860px){
+  .founder-section{grid-template-columns:1fr;max-width:none;text-align:center}
+  .founder-copy{margin:0 auto}
+  .founder-photo{max-width:320px;max-height:420px;margin:0 auto}
+  .top .mobile-menu nav{display:grid}
+  .program-list{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .institution-hero{padding-top:3rem;padding-bottom:3rem}
+  .updated-team,.confession ul{grid-template-columns:1fr}
+  .founder-section{padding-left:1rem;padding-right:1rem}
+  .site-links{grid-template-columns:1fr}
+}
