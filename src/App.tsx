@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import {
   ArrowRight,
   BookOpen,
@@ -423,8 +423,12 @@ function TeamPage() {
       <section className="team-grid updated-team">
         {TEAM.map((member) => (
           <article className="team-card updated-team-card" key={member.name}>
-            {member.name.startsWith("His Grace") && (
-              <img src={chancellorUrl} alt={member.name} loading="lazy" />
+            {(member.image || member.name.startsWith("His Grace")) && (
+              <img
+                src={member.image ?? chancellorUrl}
+                alt={member.name}
+                loading="lazy"
+              />
             )}
             <div className="team-body">
               <h2>{member.name}</h2>
@@ -619,6 +623,24 @@ function ContactLinks() {
 }
 
 function ApplyPage() {
+  const [fullName, setFullName] = useState("");
+  const [phoneNumber, setPhoneNumber] = useState("");
+  const [program, setProgram] = useState("");
+  const [level, setLevel] = useState("");
+  const [message, setMessage] = useState("");
+
+  const inquiryText = [
+    "DEI-ZION PROGRAM INQUIRY",
+    "",
+    `Name: ${fullName || "[Applicant name]"}`,
+    `Phone/WhatsApp: ${phoneNumber || "[Applicant phone number]"}`,
+    `Program: ${program || "[Preferred program]"}`,
+    `Level: ${level || "[Preferred level]"}`,
+    `Message: ${message || "[Applicant question]"}`,
+  ].join("\n");
+
+  const whatsappHref = `https://wa.me/${WHATSAPP_NUMBERS[0].replace(/\D/g, "")}?text=${encodeURIComponent(inquiryText)}`;
+
   return (
     <div className="page-shell">
       <PageIntro kicker="Admissions" title="Apply Now">
@@ -632,9 +654,87 @@ function ApplyPage() {
         <h2>How to enquire</h2>
         <ol>
           <li><strong>Choose a program.</strong> Review the listed programs and levels.</li>
-          <li><strong>Contact the seminary.</strong> Ask for current admission information.</li>
+          <li><strong>Complete the inquiry.</strong> We will prepare a WhatsApp message for you.</li>
           <li><strong>Confirm details before registering.</strong> Request written information about fees, duration, delivery mode and the qualification awarded.</li>
         </ol>
+      </section>
+      <section className="content-section">
+        <h2>Send a program inquiry</h2>
+        <p>
+          Complete the fields below, then continue to WhatsApp. You can review and
+          edit the prefilled message before sending it.
+        </p>
+        <form
+          className="inquiry-form"
+          onSubmit={(event) => {
+            event.preventDefault();
+            window.open(whatsappHref, "_blank", "noopener,noreferrer");
+          }}
+        >
+          <label>
+            Full name
+            <input
+              type="text"
+              name="fullName"
+              value={fullName}
+              onChange={(event) => setFullName(event.target.value)}
+              autoComplete="name"
+              required
+            />
+          </label>
+          <label>
+            Phone / WhatsApp number
+            <input
+              type="tel"
+              name="phoneNumber"
+              value={phoneNumber}
+              onChange={(event) => setPhoneNumber(event.target.value)}
+              autoComplete="tel"
+              required
+            />
+          </label>
+          <label>
+            Preferred program
+            <select
+              name="program"
+              value={program}
+              onChange={(event) => setProgram(event.target.value)}
+              required
+            >
+              <option value="">Select a program</option>
+              {PROGRAMS.map((item) => (
+                <option value={item} key={item}>{item}</option>
+              ))}
+            </select>
+          </label>
+          <label>
+            Preferred level
+            <select
+              name="level"
+              value={level}
+              onChange={(event) => setLevel(event.target.value)}
+              required
+            >
+              <option value="">Select a level</option>
+              {LEVELS.map((item) => (
+                <option value={item} key={item}>{item}</option>
+              ))}
+            </select>
+          </label>
+          <label className="inquiry-message">
+            Your question
+            <textarea
+              name="message"
+              value={message}
+              onChange={(event) => setMessage(event.target.value)}
+              rows={5}
+              placeholder="Ask about admission, fees, duration or study mode."
+            />
+          </label>
+          <button className="btn primary inquiry-submit" type="submit">
+            Continue to WhatsApp
+          </button>
+        </form>
       </section>
       <section className="content-section">
         <h2>Contact the seminary</h2>

@@ -257,6 +257,13 @@ footer .small{color:var(--gold);font-family:"Cormorant Garamond",serif;font-styl
 .commitment-list{display:flex;flex-wrap:wrap;gap:.55rem;list-style:none;margin:1rem 0}
 .commitment-list li{padding:.35rem .7rem;background:#f7efd6;border-radius:999px;color:var(--navy);font-weight:600}
 .application-steps ol{display:grid;gap:.9rem;padding-left:1.5rem}
+.inquiry-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.5rem;padding:1.5rem;background:#fff;border:1px solid #e8e0c8;border-radius:8px}
+.inquiry-form label{display:grid;gap:.45rem;color:var(--navy);font-weight:700}
+.inquiry-form input,.inquiry-form select,.inquiry-form textarea{width:100%;border:1px solid #b9b3a3;border-radius:5px;background:#fff;color:var(--ink);font:inherit;padding:.72rem .8rem}
+.inquiry-form input:focus,.inquiry-form select:focus,.inquiry-form textarea:focus{outline:3px solid rgba(212,169,55,.35);border-color:var(--gold)}
+.inquiry-form textarea{resize:vertical}
+.inquiry-message{grid-column:1/-1}
+.inquiry-submit{grid-column:1/-1;justify-self:start;border:2px solid var(--gold);font:inherit;font-weight:700;cursor:pointer}
 .contact-channels{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
 .contact-channels .channel{min-width:0}
 .address{max-width:760px;margin:1rem auto 0}
@@ -282,4 +289,6 @@ footer .small{color:var(--gold);font-family:"Cormorant Garamond",serif;font-styl
   .updated-team,.confession ul{grid-template-columns:1fr}
   .founder-section{padding-left:1rem;padding-right:1rem}
   .site-links{grid-template-columns:1fr}
+  .inquiry-form{grid-template-columns:1fr}
+  .inquiry-message,.inquiry-submit{grid-column:1}
 }

@@ -56,11 +56,15 @@ export const TEAM = [
     name: "Rev. Prof. Joseph U. Nnochiri",
     credentials: "B.Sc., M.Sc., PGDE, PhD, SPD",
     title: "External Director of Academic Affairs & National Advisor",
+    image:
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOKLzzfjgYbHcoP1I8hHC-LF4X2gqTHQerf1_Wbp3qiM73Ie5tZ8k01BUVZ4v2BiIFNtw8ySricHHp_ft3nlNJQs_2dha053EtMYDZT-FG8Wb_s_Z-zvl6jN9kIFpI47jC09LzDN2YObKHgLJS7LY0rqqp0ZkqxxzYGchexBadslG5ZoO5rsep3i2U/w480-h640/IMG_20221118_133126_938.jpg",
   },
   {
     name: "Rev. Dr. Matthias Lordson Ibekwe",
     credentials: "B.A., M.A., PhD",
     title: "International Registrar & Regional Co-ordinator",
+    image:
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikQFYLYRIqQlpnDWOn3KaRgikTFV9gMApSqtSr25NiLvhPCYI_THFb2bSpA3QNJG2mNBX3-tc4APN6maiQUDN4TYuVyu2Kv9jOLS03Oxk8sVoju9uae3ufYjyROIm1_dkKmWWxBXuh6CD8P8-wJmgh7_JWhKxIxE0F3RpuzqFiqXaqEfQYs-oTDWoe/w360-h640/IMG-20230110-WA0000.jpg",
   },
   {
     name: "Rev. Apostle (Dr.) Norbeth C. Imala",
