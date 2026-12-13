@@ -234,8 +234,8 @@ footer .small{color:var(--gold);font-family:"Cormorant Garamond",serif;font-styl
 .founder-copy .degrees{margin-bottom:.8rem}
 .founder-copy .text-link{color:var(--gold-soft);margin-top:1.2rem}
 .founder-photo{width:100%;max-height:380px;object-fit:cover;object-position:top;border:3px solid var(--gold);border-radius:4px}
-.founder-images{display:grid;gap:.75rem}
-.founder-academic-photo{width:100%;height:180px;object-fit:cover;object-position:top;border:3px solid var(--gold);border-radius:4px}
+.founder-images{display:grid;gap:.75rem;min-width:0}
+.founder-academic-photo{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:top;border:3px solid var(--gold);border-radius:4px;background:#0b1a3d}
 .focus-panel{padding:clamp(1.5rem,4vw,2.5rem);background:#fff;border:1px solid #e8e0c8;border-top:5px solid var(--gold);border-radius:6px}
 .focus-panel h2{margin:.35rem 0 1.2rem}
 .focus-panel h3{margin:1.5rem 0 .8rem;color:var(--navy)}
@@ -325,6 +325,8 @@ footer .small{color:var(--gold);font-family:"Cormorant Garamond",serif;font-styl
   .founder-section{grid-template-columns:1fr;max-width:none;text-align:center}
   .founder-copy{margin:0 auto}
   .founder-photo{max-width:320px;max-height:420px;margin:0 auto}
+  .founder-images{width:min(100%,320px);margin:0 auto}
+  .founder-academic-photo{width:100%;max-width:320px;margin:0 auto}
   .top .mobile-menu nav{display:grid}
   .program-list{grid-template-columns:1fr}
 }
