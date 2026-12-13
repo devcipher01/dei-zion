@@ -1,3 +1,6 @@
+import drMatthiasImage from "./dr-matthias.png";
+import profNorbethImage from "./prof-norbeth.png";
+
 export const MOTTO =
   "Raising Distinguished Kingdom Leaders By His Grace In Wisdom, Knowledge And Services";
 
@@ -63,51 +66,13 @@ export const TEAM = [
     name: "Rev. Dr. Matthias Lordson Ibekwe",
     credentials: "B.A., M.A., PhD",
     title: "International Registrar & Regional Co-ordinator",
-    image:
-      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikQFYLYRIqQlpnDWOn3KaRgikTFV9gMApSqtSr25NiLvhPCYI_THFb2bSpA3QNJG2mNBX3-tc4APN6maiQUDN4TYuVyu2Kv9jOLS03Oxk8sVoju9uae3ufYjyROIm1_dkKmWWxBXuh6CD8P8-wJmgh7_JWhKxIxE0F3RpuzqFiqXaqEfQYs-oTDWoe/w360-h640/IMG-20230110-WA0000.jpg",
+    image: drMatthiasImage,
   },
   {
     name: "Rev. Apostle (Dr.) Norbeth C. Imala",
     credentials: "",
     title: "Rector / National Registrar & Executive Co-ordinator",
-  },
-];
-
-export const NEWS = [
-  {
-    date: "November 2026",
-    dateTime: "2026-11",
-    title: "Apostle (Dr.) Norbeth Chioma Imala receives double honours",
-    text: "Rhema City Institute & Theological Seminary awarded Apostle (Dr.) Norbeth Chioma Imala a Doctor of Divinity (Honoris Causa), alongside a Master's Certificate of Honour and Appreciation for services to God and humanity.",
-    href: "https://rhemacity-institute-seminary.blogspot.com/2026/11/you-are-highly-honoured-and-nobly.html",
-  },
-  {
-    date: "November 2026",
-    dateTime: "2026-11",
-    title: "The seminary shares upgraded working tools for current ministry",
-    text: "A Dei-Zion Kingdom Seminary update presents working tools and resources intended to support the seminary's educational and Kingdom service work.",
-    href: "https://dei-zionuseminary.blogspot.com/2026/11/behold-our-upgraded-working-tools.html",
-  },
-  {
-    date: "April 2023",
-    dateTime: "2023-04",
-    title: "ACHEITS Global Commission Incorporated welcomed to the network",
-    text: "Associated Christian Higher Education Institutes and Theological Seminaries Incorporated (ACHEITS) was received as an accreditation and educational network body serving Christian seminaries across Africa and beyond.",
-    href: "https://dei-zionseminary.blogspot.com/2023/04/welcome-to-asociated-christian-higher.html",
-  },
-  {
-    date: "January 2023",
-    dateTime: "2023-01",
-    title: "New Year festivity at Mount Zion with the Chancellor",
-    text: "Students, clergy and associates joined Rev. Prof. Cyprian Chris Jerusalem Okolie for a New Year gathering and thanksgiving at Dei-Zion Kingdom University Seminary.",
-    href: "https://dei-zionuseminary.blogspot.com/2023/01/todays-festive-day-of-happy-prosperous.html",
-  },
-  {
-    date: "September 2020",
-    dateTime: "2020-09",
-    title: "Welcome to Zion: new academic year goodwill message",
-    text: "The Chancellor welcomed students and friends to a new academic year at Zion, sharing a message of goodwill, spiritual fellowship and continued learning.",
-    href: "https://deizionkingdom.wixsite.com/dei-zionuseminary/post/welcome-to-zion-in-glory-at-dei-zion-kingdom-university-seminary-new-academic-year-goodwill-message",
+    image: profNorbethImage,
   },
 ];
 

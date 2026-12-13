@@ -25,7 +25,6 @@ import {
   KINGDOM_COMMITMENTS,
   LEVELS,
   MOTTO,
-  NEWS,
   PHONE,
   PROGRAMS,
   SACRED_CONFESSION,
@@ -36,6 +35,13 @@ import {
 import logoUrl from "./logo.png";
 import sealUrl from "./seal.png";
 import chancellorUrl from "./prof cyprian2.jpeg";
+import chancellorAcademicUrl from "./prof cyprian acedemic1.png";
+import chancellorTeamAcademicUrl from "./prof cyprian acedemic2.png";
+import cacCertificateUrl from "./cac-cert.png";
+import internationalAccreditationUrl from "./certificate_of_international accreditation.png";
+import diplomaticStatusUrl from "./global_kingdom_education_diplomatic_status certificate.png";
+import recognitionNoticeUrl from "./official public announcement and recognition notice.png";
+import { BLOG_SOURCES, loadLatestBlogPosts, type BlogPost } from "./blogFeeds";
 
 const LOGO = logoUrl;
 
@@ -213,13 +219,21 @@ function HomePage() {
           </p>
           <Link className="text-link" to="/team">Meet the educational team <ArrowRight aria-hidden="true" /></Link>
         </div>
-        <img
-          className="founder-photo"
-          src={chancellorUrl}
-          alt="Bishop Prof. Amb. Cyprian Chris Jerusalem Okolie"
-          width="720"
-          height="1280"
-        />
+        <div className="founder-images">
+          <img
+            className="founder-photo"
+            src={chancellorUrl}
+            alt="Bishop Prof. Amb. Cyprian Chris Jerusalem Okolie"
+            width="720"
+            height="1280"
+          />
+          <img
+            className="founder-academic-photo"
+            src={chancellorAcademicUrl}
+            alt="Bishop Prof. Amb. Cyprian Chris Jerusalem Okolie in academic regalia"
+            loading="lazy"
+          />
+        </div>
       </section>
 
       <section className="mv-grid home-values">
@@ -334,6 +348,49 @@ function AboutPage() {
           prepared unto the Lord.
         </p>
       </section>
+      <section className="content-section focus-panel">
+        <span className="kicker">Essential educational message to our noble scholars</span>
+        <h2>Our Exciting Focus</h2>
+        <p>
+          Dei-Zion Kingdom University Seminary Ltd exists to glorify God through
+          Christ-centred theological education, ministerial formation and servant
+          leadership development.
+        </p>
+        <p>
+          The Seminary is committed to equipping men and women with sound Biblical
+          knowledge, spiritual maturity, academic competence and practical ministry
+          skills, so that they may faithfully proclaim the Gospel of Lord Jesus Christ
+          and serve the Church and society with excellence, integrity and compassion.
+        </p>
+        <p>
+          The Seminary seeks to cultivate an environment where faith and learning are
+          integrated, Biblical truth is upheld as the foundation of teaching, and
+          students are prepared to become effective pastors, missionaries, teachers,
+          counsellors, evangelists, church administrators and Christian leaders.
+        </p>
+        <p>
+          Recognizing the changing needs of the Church and the world, the Seminary
+          promotes responsible scholarship, lifelong learning, community engagement
+          and Kingdom partnership. Through quality teaching, research, mentorship and
+          practical ministry experience, it seeks to raise leaders who positively
+          influence their churches, communities, nations and future generations.
+        </p>
+        <h3>Accordingly, the Seminary pursues these Kingdom purposes:</h3>
+        <ul className="focus-list">
+          <li>Provide sound Biblical and theological education rooted in the Holy Scriptures.</li>
+          <li>Prepare spiritually mature and ethically responsible Christian leaders for ministry and service.</li>
+          <li>Develop competent pastors, teachers, evangelists, missionaries, counsellors and church administrators.</li>
+          <li>Promote excellence in theological scholarship, research and Christian leadership.</li>
+          <li>Encourage evangelism, discipleship, missions and community transformation through the Gospel of Lord Jesus Christ De Messiah.</li>
+          <li>Foster Christian character, servant leadership, integrity and accountability in life and ministry.</li>
+          <li>Establish strategic academic partnerships that strengthen theological education while respecting the identity and governance of collaborating institutions.</li>
+          <li>Contribute to the advancement of the Kingdom of God through faithful teaching, practical ministry and compassionate service to humanity.</li>
+        </ul>
+        <p className="focus-signature">
+          His Grace, Bishop Prof. Amb. Cyprian Chris Jerusalem Okolie, PhD, DD, DHA,
+          Th.D., DDP, JP
+        </p>
+      </section>
       <section className="content-section theme-panel">
         <h2>Our Motto</h2>
         <p>{MOTTO}</p>
@@ -439,7 +496,11 @@ function TeamPage() {
           <article className="team-card updated-team-card" key={member.name}>
             {(member.image || member.name.startsWith("His Grace")) && (
               <img
-                src={member.image ?? chancellorUrl}
+                src={
+                  member.name.startsWith("His Grace")
+                    ? chancellorTeamAcademicUrl
+                    : member.image
+                }
                 alt={member.name}
                 loading="lazy"
               />
@@ -478,6 +539,45 @@ function AccreditationPage() {
           accreditation and educational network body serving Christian seminaries.
         </p>
       </section>
+      <section className="content-section certificate-section">
+        <h2>Institution-provided documents</h2>
+        <p>
+          The following documents were supplied by the institution. Select an image
+          to view it at full size. Their contents and issuing authorities have not
+          been independently verified by this website.
+        </p>
+        <div className="certificate-grid">
+          <figure className="certificate-card">
+            <a href={cacCertificateUrl} target="_blank" rel="noopener noreferrer">
+              <img src={cacCertificateUrl} alt="Supplied Certificate of Incorporation document" loading="lazy" />
+            </a>
+            <figcaption>Corporate Affairs Commission Certificate of Incorporation</figcaption>
+            <p>Company registration document; incorporation is distinct from educational accreditation.</p>
+          </figure>
+          <figure className="certificate-card">
+            <a href={internationalAccreditationUrl} target="_blank" rel="noopener noreferrer">
+              <img src={internationalAccreditationUrl} alt="Supplied international accreditation, affiliation and partnership certificate" loading="lazy" />
+            </a>
+            <figcaption>International accreditation, affiliation &amp; partnership certificate</figcaption>
+          </figure>
+          <figure className="certificate-card">
+            <a href={diplomaticStatusUrl} target="_blank" rel="noopener noreferrer">
+              <img src={diplomaticStatusUrl} alt="Supplied global education diplomatic status and related certificates" loading="lazy" />
+            </a>
+            <figcaption>Global education diplomatic status and related certificates</figcaption>
+          </figure>
+          <figure className="certificate-card">
+            <a href={recognitionNoticeUrl} target="_blank" rel="noopener noreferrer">
+              <img src={recognitionNoticeUrl} alt="Supplied public announcement and recognition notice" loading="lazy" />
+            </a>
+            <figcaption>Public announcement &amp; recognition notice</figcaption>
+            <p>
+              The supplied notice lists an approval date of June 8, 2022 and a
+              reserved-until date of August 7, 2022. Request current records.
+            </p>
+          </figure>
+        </div>
+      </section>
       <aside className="verification-note">
         <h2>Recognition depends on the qualification and jurisdiction</h2>
         <p>
@@ -491,29 +591,95 @@ function AccreditationPage() {
   );
 }
 
+function useLatestBlogPosts() {
+  const [posts, setPosts] = useState<BlogPost[]>([]);
+  const [errors, setErrors] = useState<string[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [refreshKey, setRefreshKey] = useState(0);
+
+  useEffect(() => {
+    let active = true;
+    setLoading(true);
+
+    loadLatestBlogPosts().then((result) => {
+      if (!active) return;
+      setPosts(result.posts);
+      setErrors(result.errors);
+      setLoading(false);
+    });
+
+    return () => {
+      active = false;
+    };
+  }, [refreshKey]);
+
+  return {
+    posts,
+    errors,
+    loading,
+    refresh: () => setRefreshKey((key) => key + 1),
+  };
+}
+
 function NewsList({ limit }: { limit?: number }) {
-  const shownNews = limit ? NEWS.slice(0, limit) : NEWS;
+  const { posts, errors, loading, refresh } = useLatestBlogPosts();
+  const shownPosts = limit ? posts.slice(0, limit) : posts;
 
   return (
-    <div className="news-list">
-      {shownNews.map((item) => (
-        <article className="news-item" key={item.title}>
-          <MessageSquare aria-hidden="true" />
-          <div>
-            <time dateTime={item.dateTime}>{item.date}</time>
-            <h3>
-              <a href={item.href} target="_blank" rel="noopener noreferrer">
-                {item.title} <ExternalLink aria-hidden="true" />
-              </a>
-            </h3>
-            <p>{item.text}</p>
-            <a className="news-link" href={item.href} target="_blank" rel="noopener noreferrer">
-              Read the original post <ExternalLink aria-hidden="true" />
-            </a>
-          </div>
-        </article>
-      ))}
-    </div>
+    <>
+      {loading && <p className="feed-status" role="status">Loading latest blog posts...</p>}
+      {!loading && errors.length > 0 && posts.length > 0 && (
+        <div className="feed-error" role="status">
+          <p>Some blogs are temporarily unavailable. Showing posts from available blogs.</p>
+          <button className="feed-retry" type="button" onClick={refresh}>Retry</button>
+        </div>
+      )}
+      {!loading && shownPosts.length === 0 && errors.length === 0 && (
+        <p className="feed-status">No blog posts are available right now.</p>
+      )}
+      {shownPosts.length > 0 && (
+        <div className="news-list">
+          {shownPosts.map((post) => (
+            <article className="news-item blog-post" key={post.id}>
+              {post.image
+                ? <img className="blog-post-image" src={post.image} alt="" loading="lazy" />
+                : <MessageSquare aria-hidden="true" />}
+              <div className="blog-post-content">
+                <span className="blog-source">{post.source}</span>
+                <time dateTime={post.published}>
+                  {new Intl.DateTimeFormat(undefined, { dateStyle: "long" })
+                    .format(new Date(post.published))}
+                </time>
+                <h3>
+                  <a href={post.url} target="_blank" rel="noopener noreferrer">
+                    {post.title} <ExternalLink aria-hidden="true" />
+                  </a>
+                </h3>
+                <p>{post.summary || "Open the blog to read this post."}</p>
+                <a className="news-link" href={post.url} target="_blank" rel="noopener noreferrer">
+                  Read the original post <ExternalLink aria-hidden="true" />
+                </a>
+              </div>
+            </article>
+          ))}
+        </div>
+      )}
+      {!loading && posts.length === 0 && errors.length > 0 && (
+        <div className="feed-error" role="status">
+          <p>The blog feeds are temporarily unavailable. You can retry or visit a blog directly.</p>
+          <button className="feed-retry" type="button" onClick={refresh}>Retry</button>
+          <ul className="feed-source-links">
+            {BLOG_SOURCES.map((source) => (
+              <li key={source.url}>
+                <a href={source.url} target="_blank" rel="noopener noreferrer">
+                  Visit {source.name} <ExternalLink aria-hidden="true" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </>
   );
 }
 
@@ -521,8 +687,40 @@ function NewsPage() {
   return (
     <div className="page-shell">
       <PageIntro kicker="Updates and publications" title="News & Blogs">
-        News items link to their original posts on external websites.
+        Latest posts from the Dei-Zion blogs, ordered newest first. Select a post to
+        read the full article on its original blog.
       </PageIntro>
+      <section className="admission-publication" aria-labelledby="admission-publication-title">
+        <span className="kicker">Admission publication</span>
+        <h2 id="admission-publication-title">Admission! Admission!! Admission!!!</h2>
+        <p className="admission-lead">
+          A grand solution for your academics, missionary, divinity, ministerial,
+          religious education and social education success is here.
+        </p>
+        <p>
+          Take the opportunity to pursue your Kingdom goal and educational future
+          through Dei-Zion Kingdom University Seminary Ltd through study in theology,
+          divinity, religious education, Biblical archaeology, ministerial field
+          technology, Biblical field laboratory, humanities, business education,
+          prophetic ministries, pastoral counselling, Christian leadership and
+          English and business communications.
+        </p>
+        <p>
+          Certified diplomas, advanced diplomas, postgraduate diplomas and seminary
+          degrees are available at the appropriate approved levels. Request current
+          entry requirements, delivery details and fees before applying.
+        </p>
+        <div className="admission-actions">
+          <Link className="btn primary" to="/apply">Get Registered Today</Link>
+          <Link className="text-link" to="/programs">
+            View programs and study levels <ArrowRight aria-hidden="true" />
+          </Link>
+        </div>
+        <p className="admission-signature">
+          Courtesy of His Grace, Bishop Prof. Amb. Cyprian Chris Jerusalem Okolie,
+          PhD, DD, DHA, D.Hum., Th.D., DDP, JP — Founder / President-Director &amp; Chancellor
+        </p>
+      </section>
       <section className="content-section">
         <NewsList />
       </section>

@@ -120,6 +120,28 @@ h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.15;font-we
 .news-item h3{font-size:1.15rem;color:var(--navy)}
 .news-item time{display:block;font-size:.82rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#8a6d1c;margin-bottom:.2rem}
 .news-item p{font-size:.94rem;color:#4b4b60}
+.blog-post{gap:1.2rem}
+.blog-post-image{flex:0 0 150px;width:150px;height:120px;object-fit:cover;border-radius:4px;background:#eee}
+.blog-post-content{min-width:0}
+.blog-source{display:inline-block;margin-bottom:.25rem;color:var(--purple);font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.news-item h3 a{text-decoration:none}
+.news-item h3 a:hover{text-decoration:underline}
+.news-item h3 svg,.news-link svg,.feed-source-links svg{display:inline-block;width:15px;height:15px;vertical-align:-2px}
+.feed-status,.feed-error{max-width:820px;margin:0 auto 1rem;padding:1rem 1.2rem;border-radius:6px}
+.feed-status{background:#fff;color:#4b4b60}
+.feed-error{background:#fff3dd;border:1px solid #e8c976;color:#593f0a}
+.feed-retry{margin-top:.55rem;padding:.35rem .7rem;border:1px solid #8a6d1c;border-radius:4px;background:#fff;color:var(--navy);font:inherit;font-weight:700;cursor:pointer}
+.admission-publication{max-width:900px;margin:0 auto 2.5rem;padding:clamp(1.5rem,4vw,2.5rem);background:var(--navy);border:2px solid var(--gold);border-radius:8px;color:#fff;text-align:center}
+.admission-publication h2{margin:.35rem 0 1rem;color:var(--gold-soft);font-size:clamp(2rem,5vw,3.2rem)}
+.admission-publication p{max-width:760px;margin:.8rem auto;color:#e9e5d9}
+.admission-publication .admission-lead{font-family:"Cormorant Garamond",serif;font-size:clamp(1.3rem,2.8vw,1.8rem);color:#fff;font-weight:700}
+.admission-actions{display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;margin-top:1.5rem}
+.admission-actions .btn{color:var(--navy-deep)}
+.admission-actions .text-link{color:var(--gold-soft)}
+.admission-publication .admission-signature{margin-top:1.5rem;padding-top:1rem;border-top:1px solid rgba(240,217,138,.35);font-size:.9rem}
+.feed-retry:hover{background:#f7efd6}
+.feed-source-links{display:grid;gap:.5rem;max-width:820px;margin:1rem auto;padding-left:1.2rem}
+.feed-source-links a{color:var(--purple);font-weight:600}
 
 /* welcome / zion */
 .zion{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,4rem);align-items:center;max-width:1100px;margin:0 auto;padding:clamp(3rem,7vw,6rem) clamp(1rem,5vw,3rem)}
@@ -204,6 +226,14 @@ footer .small{color:var(--gold);font-family:"Cormorant Garamond",serif;font-styl
 .founder-copy .degrees{margin-bottom:.8rem}
 .founder-copy .text-link{color:var(--gold-soft);margin-top:1.2rem}
 .founder-photo{width:100%;max-height:380px;object-fit:cover;object-position:top;border:3px solid var(--gold);border-radius:4px}
+.founder-images{display:grid;gap:.75rem}
+.founder-academic-photo{width:100%;height:180px;object-fit:cover;object-position:top;border:3px solid var(--gold);border-radius:4px}
+.focus-panel{padding:clamp(1.5rem,4vw,2.5rem);background:#fff;border:1px solid #e8e0c8;border-top:5px solid var(--gold);border-radius:6px}
+.focus-panel h2{margin:.35rem 0 1.2rem}
+.focus-panel h3{margin:1.5rem 0 .8rem;color:var(--navy)}
+.focus-list{display:grid;gap:.65rem;padding:0;list-style:none}
+.focus-list li{padding:.75rem .85rem;background:#f7f3e8;border-left:3px solid var(--gold);border-radius:4px}
+.focus-signature{margin-top:1.5rem;padding-top:1rem;border-top:1px solid #e8e0c8;font-weight:700;color:var(--navy)}
 .home-values{padding-top:3rem}
 .home-values .mv-card .text-link{margin-top:1rem}
 .home-programs{padding-top:3rem}
@@ -245,6 +275,12 @@ footer .small{color:var(--gold);font-family:"Cormorant Garamond",serif;font-styl
 .updated-team-card .team-title{margin-top:.5rem}
 .verification-note{max-width:900px;margin:0 auto;background:#fff8e8}
 .verification-note h2{font-size:1.35rem;color:var(--navy);margin-bottom:.5rem}
+.certificate-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin-top:1.25rem}
+.certificate-card{margin:0;padding:1rem;background:#fff;border:1px solid #e8e0c8;border-radius:6px;box-shadow:0 6px 18px rgba(11,26,61,.06)}
+.certificate-card a{display:block}
+.certificate-card img{display:block;width:100%;height:320px;object-fit:contain;background:#f7f5ef}
+.certificate-card figcaption{margin-top:.8rem;color:var(--navy);font-weight:700}
+.certificate-card p{margin-top:.4rem;color:#4b4b60;font-size:.9rem}
 .creed-page .faith-articles{display:grid;gap:1rem;margin-top:1.5rem}
 .faith-article{padding:1.3rem;background:#fff;border:1px solid #e8e0c8;border-left:4px solid var(--gold);border-radius:5px}
 .faith-article h2{font-size:1.3rem}
@@ -287,8 +323,11 @@ footer .small{color:var(--gold);font-family:"Cormorant Garamond",serif;font-styl
 @media (max-width:560px){
   .institution-hero{padding-top:3rem;padding-bottom:3rem}
   .updated-team,.confession ul{grid-template-columns:1fr}
+  .certificate-grid{grid-template-columns:1fr}
   .founder-section{padding-left:1rem;padding-right:1rem}
   .site-links{grid-template-columns:1fr}
   .inquiry-form{grid-template-columns:1fr}
   .inquiry-message,.inquiry-submit{grid-column:1}
+  .blog-post{display:block}
+  .blog-post-image{width:100%;height:190px;margin-bottom:.8rem}
 }
