@@ -690,36 +690,13 @@ function NewsPage() {
         Latest posts from the Dei-Zion blogs, ordered newest first. Select a post to
         read the full article on its original blog.
       </PageIntro>
-      <section className="admission-publication" aria-labelledby="admission-publication-title">
-        <span className="kicker">Admission publication</span>
-        <h2 id="admission-publication-title">Admission! Admission!! Admission!!!</h2>
-        <p className="admission-lead">
-          A grand solution for your academics, missionary, divinity, ministerial,
-          religious education and social education success is here.
-        </p>
-        <p>
-          Take the opportunity to pursue your Kingdom goal and educational future
-          through Dei-Zion Kingdom University Seminary Ltd through study in theology,
-          divinity, religious education, Biblical archaeology, ministerial field
-          technology, Biblical field laboratory, humanities, business education,
-          prophetic ministries, pastoral counselling, Christian leadership and
-          English and business communications.
-        </p>
-        <p>
-          Certified diplomas, advanced diplomas, postgraduate diplomas and seminary
-          degrees are available at the appropriate approved levels. Request current
-          entry requirements, delivery details and fees before applying.
-        </p>
-        <div className="admission-actions">
-          <Link className="btn primary" to="/apply">Get Registered Today</Link>
-          <Link className="text-link" to="/programs">
-            View programs and study levels <ArrowRight aria-hidden="true" />
-          </Link>
+      <section className="admission-news-banner" aria-label="Admission announcement">
+        <div>
+          <span className="kicker">Admission publication</span>
+          <h2>Admission! Admission!! Admission!!!</h2>
+          <p>Applications for 2027 / 2028 are open. Learn how to begin your inquiry.</p>
         </div>
-        <p className="admission-signature">
-          Courtesy of His Grace, Bishop Prof. Amb. Cyprian Chris Jerusalem Okolie,
-          PhD, DD, DHA, D.Hum., Th.D., DDP, JP — Founder / President-Director &amp; Chancellor
-        </p>
+        <Link className="btn primary" to="/apply">View Admission Details</Link>
       </section>
       <section className="content-section">
         <NewsList />
@@ -862,6 +839,37 @@ function ApplyPage() {
       <section className="admissions-banner page-admissions-banner" aria-label="Admissions announcement">
         <p>2027 / 2028 — Applications Now Open</p>
       </section>
+      <section className="admission-publication" aria-labelledby="admission-publication-title">
+        <span className="kicker">Admission publication</span>
+        <h2 id="admission-publication-title">Admission! Admission!! Admission!!!</h2>
+        <p className="admission-lead">
+          A grand solution for your academics, missionary, divinity, ministerial,
+          religious education and social education success is here.
+        </p>
+        <p>
+          Take the opportunity to pursue your Kingdom goal and educational future
+          through Dei-Zion Kingdom University Seminary Ltd through study in theology,
+          divinity, religious education, Biblical archaeology, ministerial field
+          technology, Biblical field laboratory, humanities, business education,
+          prophetic ministries, pastoral counselling, Christian leadership and
+          English and business communications.
+        </p>
+        <p>
+          Certified diplomas, advanced diplomas, postgraduate diplomas and seminary
+          degrees are available at the appropriate approved levels. Request current
+          entry requirements, delivery details and fees before applying.
+        </p>
+        <div className="admission-actions">
+          <a className="btn primary" href="#application-form">Complete the Inquiry Form</a>
+          <Link className="text-link" to="/programs">
+            View programs and study levels <ArrowRight aria-hidden="true" />
+          </Link>
+        </div>
+        <p className="admission-signature">
+          Courtesy of His Grace, Bishop Prof. Amb. Cyprian Chris Jerusalem Okolie,
+          PhD, DD, DHA, D.Hum., Th.D., DDP, JP — Founder / President-Director &amp; Chancellor
+        </p>
+      </section>
       <section className="content-section application-steps">
         <h2>How to enquire</h2>
         <ol>
@@ -877,6 +885,7 @@ function ApplyPage() {
           edit the prefilled message before sending it.
         </p>
         <form
+          id="application-form"
           className="inquiry-form"
           onSubmit={(event) => {
             event.preventDefault();

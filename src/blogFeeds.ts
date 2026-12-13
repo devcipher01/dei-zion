@@ -46,6 +46,22 @@ export const BLOG_SOURCES: BlogSource[] = [
     name: "Dei-Zion Kingdom Treasureland Ministries",
     url: "https://dei-zionkingdom-tlandministries.blogspot.com",
   },
+  {
+    name: "Dei-Zion Global Incorporated",
+    url: "https://global-incorporsted.blogspot.com",
+  },
+  {
+    name: "Rhema City Education Commission",
+    url: "https://rhemacity-educomm.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Kingdom Treasureland Ministries Inc.",
+    url: "https://dei-zionkingdom-tlandministriesinc.blogspot.com",
+  },
+  {
+    name: "ACHEITS Global Incorporated",
+    url: "https://acheitsglobal-incorporated.blogspot.com",
+  },
 ];
 
 let callbackSequence = 0;
