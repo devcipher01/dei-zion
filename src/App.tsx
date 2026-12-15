@@ -36,12 +36,18 @@ import logoUrl from "./logo.png";
 import sealUrl from "./seal.png";
 import chancellorUrl from "./prof cyprian2.jpeg";
 import chancellorAcademicUrl from "./prof cyprian acedemic1.png";
-import chancellorTeamAcademicUrl from "./prof cyprian acedemic2.png";
+import chancellorTeamAcademicUrl from "./prof cyprian academic3.jpeg";
 import cacCertificateUrl from "./cac-cert.png";
 import internationalAccreditationUrl from "./certificate_of_international accreditation.png";
 import diplomaticStatusUrl from "./global_kingdom_education_diplomatic_status certificate.png";
 import recognitionNoticeUrl from "./official public announcement and recognition notice.png";
-import { BLOG_SOURCES, loadLatestBlogPosts, type BlogPost } from "./blogFeeds";
+import {
+  BLOG_SOURCES,
+  DOCUMENT_UPDATES_SOURCE,
+  loadBlogPosts,
+  loadLatestBlogPosts,
+  type BlogPost,
+} from "./blogFeeds";
 
 const LOGO = logoUrl;
 
@@ -517,6 +523,89 @@ function TeamPage() {
   );
 }
 
+function DocumentUpdates() {
+  const [posts, setPosts] = useState<BlogPost[]>([]);
+  const [error, setError] = useState("");
+  const [loading, setLoading] = useState(true);
+  const [refreshKey, setRefreshKey] = useState(0);
+
+  useEffect(() => {
+    let active = true;
+    setLoading(true);
+    setError("");
+
+    loadBlogPosts(DOCUMENT_UPDATES_SOURCE).then((latestPosts) => {
+      if (!active) return;
+      setPosts(latestPosts);
+      setLoading(false);
+    }).catch((reason: unknown) => {
+      if (!active) return;
+      setError(reason instanceof Error
+        ? reason.message
+        : "Unable to load document updates.");
+      setLoading(false);
+    });
+
+    return () => {
+      active = false;
+    };
+  }, [refreshKey]);
+
+  return (
+    <section className="document-updates" aria-labelledby="document-updates-title">
+      <h3 id="document-updates-title">Latest document updates</h3>
+      <p>Recent notices and document updates from the institution’s document blog.</p>
+      {loading && <p className="feed-status" role="status">Loading document updates...</p>}
+      {!loading && error && (
+        <div className="feed-error" role="status">
+          <p>Document updates are temporarily unavailable. {error}</p>
+          <button
+            className="feed-retry"
+            type="button"
+            onClick={() => setRefreshKey((key) => key + 1)}
+          >
+            Retry
+          </button>
+          <p>
+            <a href={DOCUMENT_UPDATES_SOURCE.url} target="_blank" rel="noopener noreferrer">
+              Visit the document updates blog
+            </a>
+          </p>
+        </div>
+      )}
+      {!loading && !error && posts.length === 0 && (
+        <p className="feed-status">There are no document updates available right now.</p>
+      )}
+      {!loading && posts.length > 0 && (
+        <div className="news-list">
+          {posts.map((post) => (
+            <article className="news-item blog-post" key={post.id}>
+              {post.image
+                ? <img className="blog-post-image" src={post.image} alt="" loading="lazy" />
+                : <MessageSquare aria-hidden="true" />}
+              <div className="blog-post-content">
+                <time dateTime={post.published}>
+                  {new Intl.DateTimeFormat(undefined, { dateStyle: "long" })
+                    .format(new Date(post.published))}
+                </time>
+                <h4>
+                  <a href={post.url} target="_blank" rel="noopener noreferrer">
+                    {post.title} <ExternalLink aria-hidden="true" />
+                  </a>
+                </h4>
+                <p>{post.summary || "Open the post to view its document update."}</p>
+                <a className="news-link" href={post.url} target="_blank" rel="noopener noreferrer">
+                  View document update <ExternalLink aria-hidden="true" />
+                </a>
+              </div>
+            </article>
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}
+
 function AccreditationPage() {
   return (
     <div className="page-shell">
@@ -577,16 +666,8 @@ function AccreditationPage() {
             </p>
           </figure>
         </div>
+        <DocumentUpdates />
       </section>
-      <aside className="verification-note">
-        <h2>Recognition depends on the qualification and jurisdiction</h2>
-        <p>
-          These are institution-provided statements, not an independent verification
-          of government approval or accreditation. Prospective students should request
-          current documentation and confirm recognition directly with the relevant
-          authority or institution before enrolling.
-        </p>
-      </aside>
     </div>
   );
 }

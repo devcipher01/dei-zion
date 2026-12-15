@@ -64,6 +64,11 @@ export const BLOG_SOURCES: BlogSource[] = [
   },
 ];
 
+export const DOCUMENT_UPDATES_SOURCE: BlogSource = {
+  name: "Dei-Zion Document Updates",
+  url: "https://dei-zionupdates-comm.blogspot.com",
+};
+
 let callbackSequence = 0;
 
 function getText(value?: BloggerText) {
@@ -156,6 +161,10 @@ function loadFeed(source: BlogSource): Promise<BlogPost[]> {
     };
     document.head.append(script);
   });
+}
+
+export function loadBlogPosts(source: BlogSource) {
+  return loadFeed(source);
 }
 
 export async function loadLatestBlogPosts() {
