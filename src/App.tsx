@@ -37,10 +37,18 @@ import sealUrl from "./seal.png";
 import chancellorUrl from "./prof cyprian2.jpeg";
 import chancellorAcademicUrl from "./prof cyprian acedemic1.png";
 import chancellorTeamAcademicUrl from "./prof cyprian academic3.jpeg";
+import aboutChancellorAcademicUrl from "./academic-regalia-about.jpeg";
 import cacCertificateUrl from "./cac-cert.png";
 import internationalAccreditationUrl from "./certificate_of_international accreditation.png";
 import diplomaticStatusUrl from "./global_kingdom_education_diplomatic_status certificate.png";
 import recognitionNoticeUrl from "./official public announcement and recognition notice.png";
+import certificateOfCompletionUrl from "./certificates/cert-of-completion.png";
+import globalEducationExcellenceUrl from "./certificates/cert-of global education and excellence.png";
+import internationalAccreditationDocumentUrl from "./certificates/cert-of-international-accreditation.png";
+import globalCharterUrl from "./certificates/global-charter.png";
+import globalEducationCertificateUrl from "./certificates/global-education-cert.png";
+import royalProclamationUrl from "./certificates/royal-proclamation.png";
+import royalProclamationTwoUrl from "./certificates/royal-proclamation2.png";
 import {
   BLOG_SOURCES,
   DOCUMENT_UPDATES_SOURCE,
@@ -50,6 +58,37 @@ import {
 } from "./blogFeeds";
 
 const LOGO = logoUrl;
+
+const ADDITIONAL_DOCUMENTS = [
+  {
+    image: certificateOfCompletionUrl,
+    title: "Certificate of Completion",
+  },
+  {
+    image: globalEducationExcellenceUrl,
+    title: "Certificate of Global Educational Service and Excellence",
+  },
+  {
+    image: internationalAccreditationDocumentUrl,
+    title: "Certificate of International Accreditation, Affiliation and Partnership",
+  },
+  {
+    image: globalCharterUrl,
+    title: "Global Charter",
+  },
+  {
+    image: globalEducationCertificateUrl,
+    title: "Global Education Certificate",
+  },
+  {
+    image: royalProclamationUrl,
+    title: "Royal Proclamation 1",
+  },
+  {
+    image: royalProclamationTwoUrl,
+    title: "Royal Proclamation 2",
+  },
+];
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -215,6 +254,77 @@ function HomePage() {
         </div>
       </section>
 
+      <section className="section home-client-message">
+        <div className="home-client-heading">
+          <span className="kicker">A welcome to prospective scholars</span>
+          <h2>You Are Welcome To “Dei-Zion Kingdom Of God Treasureland Commission Int'l Ltd”</h2>
+        </div>
+        <p>
+          Here and under our tutelage, your educational training is unique, thorough,
+          interesting, effective, practical and Lord Christ De Messiah-oriented, and
+          delivered by exceptionally qualified Kingdom saintly professionals,
+          Christian and Zionist erudite scholars and professors with unrivalled
+          experience, together with a skillful blend of theory and practice—an ideal
+          combination that is easy to understand.
+        </p>
+        <section className="home-client-offerings">
+          <h3>Our Globally Recognized and Accepted Awards</h3>
+          <p>
+            Our Certified Diploma, Advanced Diploma (Hons.), PGD and University
+            Seminary Degrees are available in:
+          </p>
+          <ul className="home-client-programs">
+            <li>Religious Education</li>
+            <li>Theology</li>
+            <li>Divinity</li>
+            <li>Biblical Archaeology</li>
+            <li>Ministerial Field Technology</li>
+            <li>Biblical Field Laboratory</li>
+            <li>Social Education (Humanities)</li>
+            <li>Business Education</li>
+            <li>Prophetic Ministries</li>
+            <li>Pastoral Counseling</li>
+            <li>Christian Leadership</li>
+            <li>English &amp; Business Communications</li>
+          </ul>
+          <p>And other related study areas.</p>
+        </section>
+        <section className="home-client-investment">
+          <h3>A Real-Life Investment</h3>
+          <p>
+            Your ability to face the future squarely with confidence—happy in the
+            knowledge that you can take full advantage of the opportunities that come
+            your way—is a position we are determined to help you achieve when you are
+            eager to invest in your own future. Certainly, that is how you must regard
+            your education—as an investment. Surely, an investment in yourself and in
+            your future!
+          </p>
+          <p>
+            Moreover, it is an investment which, based on your discovered
+            potentialities and realized acumen, should pay you dividends for the rest
+            of your life.
+          </p>
+          <p>
+            When everything is considered and all the benefits are added up, you will
+            appreciate that the token fees are really of quite minor importance—a
+            token appreciation to help keep the sacred business at stake going.
+            Whatever little costs you incur to secure your happy, prosperous life and
+            future are well worthwhile. After all, no golden things ever come so easily
+            or freely! Make a good investment now and you will reap the dividends
+            forever. So be it, Almighty God.
+          </p>
+        </section>
+        <div className="home-message-actions">
+          <Link className="btn primary" to="/apply">Get Registered Today</Link>
+        </div>
+        <p className="home-message-signature">
+          His Grace, Bishop Prof. Amb. Cyprian Chris Jerusalem Okolie, PhD, DD, DHA,
+          D.Hum., Th.D., DDP, JP
+          <br />
+          (Sacred Kingdom Global Community &amp; Digital Space Bishop @ Zion In Glory)
+        </p>
+      </section>
+
       <section className="founder-section">
         <div className="founder-copy">
           <span className="kicker">Founder / President-Director &amp; Chancellor</span>
@@ -273,6 +383,74 @@ function HomePage() {
         <div className="actions centered-actions">
           <Link className="btn primary" to="/programs">View all programs and levels</Link>
         </div>
+      </section>
+
+      <section className="admission-publication home-admission-publication" aria-labelledby="home-admission-title">
+        <span className="kicker">A message to prospective students</span>
+        <h2 id="home-admission-title">Admission! Admission!! Admission!!!</h2>
+        <p className="admission-lead">
+          A grand solution for your academics, missionary, divinity, ministerial
+          careers, religious education, Kingdom ministries and social education
+          success and glory is here—for you!
+        </p>
+        <p>
+          Your opportunity to attain your Kingdom goal and eternal hope @ Zion and
+          secure your unique ministerial, educational and social greatness, along
+          with lifelong prosperity, and become more confident and self-assured is
+          here—for you!
+        </p>
+        <p>
+          Alternatively, you can go on being hungry and angry eternally without a
+          realized hope and goal, or decide right from today to say a final bye-bye to
+          failure, wretchedness, social damage and academic mediocrity by making the
+          right decision at the right time to read at:
+        </p>
+        <ul className="home-admission-institutions">
+          <li>DEI-ZION KINGDOM UNIVERSITY SEMINARY LTD</li>
+          <li>DEI-ZION KINGDOM INSTITUTE AND INTERNATIONAL SEMINARY LTD</li>
+          <li>DEI-ZION KINGDOM GLOBAL ACADEMY AND BISHOPRIC UNIVERSITY SEMINARY LTD</li>
+        </ul>
+        <p className="home-admission-membership">
+          (University Seminary Education Group Membership Thrones)
+        </p>
+        <p className="home-admission-connector">In</p>
+        <ul className="home-admission-institutions">
+          <li>DEI-ZION KINGDOM INCORPORATED UNIVERSITIES EDUCATION GROUP NETWORK INT'L LTD</li>
+        </ul>
+        <p className="home-admission-connector">(a.k.a.)</p>
+        <ul className="home-admission-institutions">
+          <li>DEI-ZION KINGDOM ASSOCIATED INSTITUTES AND UNIVERSITY SEMINARIES GROUP LTD</li>
+        </ul>
+        <p className="home-admission-connector">[Incorporated In]</p>
+        <ul className="home-admission-institutions">
+          <li>DEI-ZION KINGDOM OF GOD TREASURELAND SEMINARY AND MINISTRY COMMISSION INT'L LTD</li>
+        </ul>
+        <p>
+          “Kingdom Education Of The Clergy And Working Laity: To God's Glory And
+          Services To Humanity By His Grace.”
+        </p>
+        <p>
+          “Dei-Zion Kingdom Treasureland Education of Seminary &amp; Ministry
+          Commission is set up to set the pace while others follow in academics,
+          divinity, ministerial careers, religious education and social education at
+          the purest peak of educational standards, evaluation and assessment, with
+          superfine consultancy.”
+        </p>
+        <p>
+          “Teach and train them, nourish, enlighten, equip and project them—until they
+          know how prepared we are set to serve in education and Kingdom ministries @
+          Zion In Glory, to God's glory and services to humanity.”
+        </p>
+        <div className="admission-actions">
+          <Link className="btn primary" to="/apply">Get Registered Today</Link>
+          <Link className="text-link" to="/programs">
+            View programs and study levels <ArrowRight aria-hidden="true" />
+          </Link>
+        </div>
+        <p className="admission-signature">
+          Courtesy of His Grace, Bishop Prof. Amb. Cyprian Chris Jerusalem Okolie,
+          PhD, DD, DHA, D.Hum., Th.D., DDP, JP — Founder / President-Director &amp; Chancellor.
+        </p>
       </section>
 
       <section className="benediction-section">
@@ -392,6 +570,12 @@ function AboutPage() {
           <li>Establish strategic academic partnerships that strengthen theological education while respecting the identity and governance of collaborating institutions.</li>
           <li>Contribute to the advancement of the Kingdom of God through faithful teaching, practical ministry and compassionate service to humanity.</li>
         </ul>
+        <img
+          className="about-chancellor-photo"
+          src={aboutChancellorAcademicUrl}
+          alt="Bishop Prof. Cyprian Jerusalem Okolie in academic regalia"
+          loading="lazy"
+        />
         <p className="focus-signature">
           His Grace, Bishop Prof. Amb. Cyprian Chris Jerusalem Okolie, PhD, DD, DHA,
           Th.D., DDP, JP
@@ -665,6 +849,18 @@ function AccreditationPage() {
               reserved-until date of August 7, 2022. Request current records.
             </p>
           </figure>
+          {ADDITIONAL_DOCUMENTS.map((document) => (
+            <figure className="certificate-card" key={document.image}>
+              <a href={document.image} target="_blank" rel="noopener noreferrer">
+                <img
+                  src={document.image}
+                  alt={`Supplied ${document.title.toLowerCase()} document`}
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>{document.title}</figcaption>
+            </figure>
+          ))}
         </div>
         <DocumentUpdates />
       </section>

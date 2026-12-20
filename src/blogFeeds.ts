@@ -62,6 +62,82 @@ export const BLOG_SOURCES: BlogSource[] = [
     name: "ACHEITS Global Incorporated",
     url: "https://acheitsglobal-incorporated.blogspot.com",
   },
+  {
+    name: "ACHEITS and DACHETS Global Commission Complex",
+    url: "https://acheitsandachetsglobal-commission.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Kingdom Associated Institutes and University Seminaries Group",
+    url: "https://dei-zionkingdominstitutes-seminaries.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Kingdom Treasureland Complex Services",
+    url: "https://dei-zionkingdom-tland.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Missionary Education Foundation",
+    url: "https://dei-zionuniveducation.blogspot.com",
+  },
+  {
+    name: "Rhema City Institute and Seminary",
+    url: "https://rhemacity-institute-seminary.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Treasureland University Seminaries and Ministries Commission",
+    url: "https://dei-zionuseminaries-comm.blogspot.com",
+  },
+  {
+    name: "DACHETS Global Commission",
+    url: "https://dachetsglobal-commission.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Kingdom University Education",
+    url: "https://deizionuniveducation.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Kingdom University Seminary",
+    url: "https://dei-zionuseminary.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Kingdom University Seminary",
+    url: "https://dei-zionkingdomuseminary.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Kingdom Institute and University Seminary",
+    url: "https://deizionkingdomu.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Kingdom Institute and International Seminary",
+    url: "https://dei-zionkingdom-seminaryltd.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Kingdom Global Academy and Bishopric Seminary",
+    url: "https://dei-zionkingdom-bishopricseminary.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Kingdom Global Institute and Theological Seminary",
+    url: "https://dei-zionkingdom-theologicalseminary.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Kingdom of Heaven Academy and University Seminary",
+    url: "https://dei-zionkingdomu-seminary.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Kingdom Worldwide Evangelistic Outreach Ministries",
+    url: "https://dei-zionkingdoministries.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Kingdom Treasureland Altar Worldwide",
+    url: "https://dei-zionkingdom-tlandaltar.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Kingdom of Yahweh-Elohim Church Ministries",
+    url: "https://dei-zionkingdom-churchministries.blogspot.com",
+  },
+  {
+    name: "Dei-Zion Kingdom Church Ministries International",
+    url: "https://dei-zionchurchministriesinternational.blogspot.com",
+  },
 ];
 
 export const DOCUMENT_UPDATES_SOURCE: BlogSource = {
