@@ -38,6 +38,7 @@ import chancellorUrl from "./prof cyprian2.jpeg";
 import chancellorAcademicUrl from "./prof cyprian acedemic1.png";
 import chancellorTeamAcademicUrl from "./prof cyprian academic3.jpeg";
 import aboutChancellorAcademicUrl from "./academic-regalia-about.jpeg";
+import homeAdmissionPortraitUrl from "./academic-regalia3.jpeg";
 import cacCertificateUrl from "./cac-cert.png";
 import internationalAccreditationUrl from "./certificate_of_international accreditation.png";
 import diplomaticStatusUrl from "./global_kingdom_education_diplomatic_status certificate.png";
@@ -257,7 +258,7 @@ function HomePage() {
       <section className="section home-client-message">
         <div className="home-client-heading">
           <span className="kicker">A welcome to prospective scholars</span>
-          <h2>You Are Welcome To “Dei-Zion Kingdom Of God Treasureland Commission Int'l Ltd”</h2>
+          <h2>You Are Welcome To “Dei-Zion Kingdom University Seminary Ltd”</h2>
         </div>
         <p>
           Here and under our tutelage, your educational training is unique, thorough,
@@ -447,6 +448,12 @@ function HomePage() {
             View programs and study levels <ArrowRight aria-hidden="true" />
           </Link>
         </div>
+        <img
+          className="home-admission-portrait"
+          src={homeAdmissionPortraitUrl}
+          alt="Bishop Prof. Amb. Cyprian Chris Jerusalem Okolie in academic regalia"
+          loading="lazy"
+        />
         <p className="admission-signature">
           Courtesy of His Grace, Bishop Prof. Amb. Cyprian Chris Jerusalem Okolie,
           PhD, DD, DHA, D.Hum., Th.D., DDP, JP — Founder / President-Director &amp; Chancellor.
@@ -502,9 +509,11 @@ function AboutPage() {
         <h2>Our background</h2>
         <p>
           Dei-Zion Kingdom University Seminary Ltd is part of the Dei-Zion Kingdom
-          Education Group Int'l Inc. The seminary's stated purpose is to provide
-          Kingdom education and prepare students for Christian, educational and
-          ministerial service.
+          Incorporated Universities Education Group Int'l Network, also referred to
+          in the supplied materials by the abridged name Dei-Zion Kingdom Education
+          Group Int'l Network. The seminary's stated purpose is to provide Kingdom
+          education and prepare students for Christian, educational and ministerial
+          service.
         </p>
         <p>
           The institution describes its teaching as a blend of theory and practice,
@@ -638,8 +647,9 @@ function BodiesPage() {
   return (
     <div className="page-shell">
       <PageIntro kicker="Institutional relationships" title="Our Educational Bodies">
-        The names and relationships below reflect the information supplied for this
-        website. Contact the relevant institution for current organizational details.
+        The supplied materials use “educational institutions” and “educational
+        bodies (group networks)” interchangeably. Names and relationships below
+        reflect those materials and are grouped for readability.
       </PageIntro>
       <section className="content-section body-card">
         <h2>Institution</h2>
@@ -655,10 +665,13 @@ function BodiesPage() {
         </p>
       </section>
       <section className="content-section body-card">
-        <h2>Education groups and networks named in the supplied materials</h2>
+        <h2>Educational Institutions &amp; Bodies (Group Networks)</h2>
         <ul>
-          <li>Dei-Zion Kingdom Education Group Int'l Inc.</li>
-          <li>Dei-Zion Kingdom Incorporated Universities Education Group Network Int'l Ltd</li>
+          <li>
+            Dei-Zion Kingdom Incorporated Universities Education Group Int'l Network
+            (also referred to by the abridged name Dei-Zion Kingdom Education Group
+            Int'l Network)
+          </li>
           <li>Dei-Zion Kingdom Associated Institutes and University Seminaries Group Ltd</li>
           <li>Dei-Zion Kingdom Institute and International Seminary Ltd</li>
           <li>Dei-Zion Kingdom Global Academy and Bishopric University Seminary Ltd</li>
